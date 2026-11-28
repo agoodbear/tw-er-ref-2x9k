@@ -1,10 +1,10 @@
 {
-  "sysdate": "2026-11-29 00:45",
-  "fetchedAt": "2026-11-28T16:47:41.428Z",
+  "sysdate": "2026-11-29 01:00",
+  "fetchedAt": "2026-11-28T17:07:38.609Z",
   "window7d": {
     "hours": 168,
     "minN": 84,
-    "snapshots": 402
+    "snapshots": 403
   },
   "hospitals": [
     {
@@ -19,10 +19,10 @@
       "wait_see": 0,
       "full": false,
       "score": 9,
-      "txt_date": "2026-11-29T00:45:03",
+      "txt_date": "2026-11-29T01:00:02",
       "rank": 22,
       "rankTotal": 55,
-      "n7d": 402,
+      "n7d": 403,
       "avg7d": 10.6
     },
     {
@@ -37,10 +37,10 @@
       "wait_see": 0,
       "full": false,
       "score": 4,
-      "txt_date": "2026-11-29T00:45:03",
+      "txt_date": "2026-11-29T01:00:02",
       "rank": 30,
       "rankTotal": 55,
-      "n7d": 402,
+      "n7d": 403,
       "avg7d": 9.5
     },
     {
@@ -55,10 +55,10 @@
       "wait_see": 1,
       "full": false,
       "score": 73,
-      "txt_date": "2026-11-29T00:45:03",
+      "txt_date": "2026-11-29T01:00:02",
       "rank": 1,
       "rankTotal": 55,
-      "n7d": 402,
+      "n7d": 403,
       "avg7d": 60.3
     },
     {
@@ -73,7 +73,7 @@
       "wait_see": null,
       "full": false,
       "score": null,
-      "txt_date": "2026-11-29T00:45:03",
+      "txt_date": "2026-11-29T01:00:02",
       "n7d": 0,
       "avg7d": null
     },
@@ -89,10 +89,10 @@
       "wait_see": 1,
       "full": false,
       "score": 6,
-      "txt_date": "2026-11-29T00:45:03",
+      "txt_date": "2026-11-29T01:00:02",
       "rank": 28,
       "rankTotal": 55,
-      "n7d": 402,
+      "n7d": 403,
       "avg7d": 5
     },
     {
@@ -107,10 +107,10 @@
       "wait_see": 0,
       "full": false,
       "score": 12,
-      "txt_date": "2026-11-29T00:45:03",
+      "txt_date": "2026-11-29T01:00:02",
       "rank": 20,
       "rankTotal": 55,
-      "n7d": 402,
+      "n7d": 403,
       "avg7d": 28.8
     },
     {
@@ -125,10 +125,10 @@
       "wait_see": 6,
       "full": false,
       "score": 22,
-      "txt_date": "2026-11-29T00:45:03",
+      "txt_date": "2026-11-29T01:00:02",
       "rank": 11,
       "rankTotal": 55,
-      "n7d": 402,
+      "n7d": 403,
       "avg7d": 17.9
     },
     {
@@ -143,10 +143,10 @@
       "wait_see": 0,
       "full": false,
       "score": 9,
-      "txt_date": "2026-11-29T00:45:03",
+      "txt_date": "2026-11-29T01:00:02",
       "rank": 23,
       "rankTotal": 55,
-      "n7d": 402,
+      "n7d": 403,
       "avg7d": 15.7
     },
     {
@@ -161,10 +161,10 @@
       "wait_see": 5,
       "full": false,
       "score": 29,
-      "txt_date": "2026-11-29T00:45:03",
+      "txt_date": "2026-11-29T01:00:02",
       "rank": 6,
       "rankTotal": 55,
-      "n7d": 402,
+      "n7d": 403,
       "avg7d": 38
     },
     {
@@ -179,7 +179,7 @@
       "wait_see": null,
       "full": false,
       "score": null,
-      "txt_date": "2026-11-29T00:45:03",
+      "txt_date": "2026-11-29T01:00:02",
       "n7d": 0,
       "avg7d": null
     },
@@ -195,10 +195,10 @@
       "wait_see": 1,
       "full": false,
       "score": 13,
-      "txt_date": "2026-11-29T00:45:03",
+      "txt_date": "2026-11-29T01:00:02",
       "rank": 18,
       "rankTotal": 55,
-      "n7d": 402,
+      "n7d": 403,
       "avg7d": 19.2
     },
     {
@@ -213,10 +213,10 @@
       "wait_see": 0,
       "full": false,
       "score": 2,
-      "txt_date": "2026-11-29T00:45:03",
+      "txt_date": "2026-11-29T01:00:02",
       "rank": 41,
       "rankTotal": 55,
-      "n7d": 402,
+      "n7d": 403,
       "avg7d": 3.8
     },
     {
@@ -231,10 +231,10 @@
       "wait_see": 0,
       "full": true,
       "score": 13,
-      "txt_date": "2026-11-29T00:45:03",
+      "txt_date": "2026-11-29T01:00:02",
       "rank": 19,
       "rankTotal": 55,
-      "n7d": 402,
+      "n7d": 403,
       "avg7d": 19.7
     },
     {
@@ -249,10 +249,10 @@
       "wait_see": 7,
       "full": false,
       "score": 31,
-      "txt_date": "2026-11-29T00:45:03",
+      "txt_date": "2026-11-29T01:00:02",
       "rank": 5,
       "rankTotal": 55,
-      "n7d": 402,
+      "n7d": 403,
       "avg7d": 34.4
     },
     {
@@ -267,11 +267,11 @@
       "wait_see": 0,
       "full": false,
       "score": 15,
-      "txt_date": "2026-11-29T00:45:03",
+      "txt_date": "2026-11-29T01:00:02",
       "rank": 16,
       "rankTotal": 55,
-      "n7d": 402,
-      "avg7d": 25.3
+      "n7d": 403,
+      "avg7d": 25.2
     },
     {
       "id": "1131100010",
@@ -285,10 +285,10 @@
       "wait_see": 0,
       "full": false,
       "score": 8,
-      "txt_date": "2026-11-29T00:45:03",
+      "txt_date": "2026-11-29T01:00:02",
       "rank": 26,
       "rankTotal": 55,
-      "n7d": 402,
+      "n7d": 403,
       "avg7d": 21.4
     },
     {
@@ -303,10 +303,10 @@
       "wait_see": 2,
       "full": true,
       "score": 27,
-      "txt_date": "2026-11-29T00:45:03",
+      "txt_date": "2026-11-29T01:00:02",
       "rank": 7,
       "rankTotal": 55,
-      "n7d": 402,
+      "n7d": 403,
       "avg7d": 32.7
     },
     {
@@ -321,10 +321,10 @@
       "wait_see": 0,
       "full": false,
       "score": 5,
-      "txt_date": "2026-11-29T00:45:03",
+      "txt_date": "2026-11-29T01:00:02",
       "rank": 29,
       "rankTotal": 55,
-      "n7d": 402,
+      "n7d": 403,
       "avg7d": 4
     },
     {
@@ -339,10 +339,10 @@
       "wait_see": 8,
       "full": false,
       "score": 32,
-      "txt_date": "2026-11-29T00:45:03",
+      "txt_date": "2026-11-29T01:00:02",
       "rank": 4,
       "rankTotal": 55,
-      "n7d": 402,
+      "n7d": 403,
       "avg7d": 29.4
     },
     {
@@ -357,10 +357,10 @@
       "wait_see": 2,
       "full": false,
       "score": 4,
-      "txt_date": "2026-11-29T00:45:03",
+      "txt_date": "2026-11-29T01:00:02",
       "rank": 31,
       "rankTotal": 55,
-      "n7d": 402,
+      "n7d": 403,
       "avg7d": 18.1
     },
     {
@@ -375,11 +375,11 @@
       "wait_see": 0,
       "full": false,
       "score": 3,
-      "txt_date": "2026-11-29T00:45:03",
+      "txt_date": "2026-11-29T01:00:02",
       "rank": 34,
       "rankTotal": 55,
-      "n7d": 402,
-      "avg7d": 25
+      "n7d": 403,
+      "avg7d": 24.9
     },
     {
       "id": "1331040513",
@@ -393,11 +393,11 @@
       "wait_see": 0,
       "full": false,
       "score": 11,
-      "txt_date": "2026-11-29T00:45:03",
+      "txt_date": "2026-11-29T01:00:02",
       "rank": 21,
       "rankTotal": 55,
-      "n7d": 402,
-      "avg7d": 39.1
+      "n7d": 403,
+      "avg7d": 39
     },
     {
       "id": "1331160010",
@@ -411,10 +411,10 @@
       "wait_see": 2,
       "full": true,
       "score": 20,
-      "txt_date": "2026-11-29T00:45:03",
+      "txt_date": "2026-11-29T01:00:02",
       "rank": 14,
       "rankTotal": 55,
-      "n7d": 402,
+      "n7d": 403,
       "avg7d": 22.4
     },
     {
@@ -429,11 +429,11 @@
       "wait_see": 4,
       "full": true,
       "score": 22,
-      "txt_date": "2026-11-29T00:45:03",
+      "txt_date": "2026-11-29T01:00:02",
       "rank": 12,
       "rankTotal": 55,
-      "n7d": 402,
-      "avg7d": 39.1
+      "n7d": 403,
+      "avg7d": 39
     },
     {
       "id": "0412040012",
@@ -447,11 +447,11 @@
       "wait_see": 0,
       "full": false,
       "score": 9,
-      "txt_date": "2026-11-29T00:45:03",
+      "txt_date": "2026-11-29T01:00:02",
       "rank": 24,
       "rankTotal": 55,
-      "n7d": 402,
-      "avg7d": 12.5
+      "n7d": 403,
+      "avg7d": 12.4
     },
     {
       "id": "0933050018",
@@ -465,10 +465,10 @@
       "wait_see": 0,
       "full": false,
       "score": 3,
-      "txt_date": "2026-11-29T00:45:03",
+      "txt_date": "2026-11-29T01:00:02",
       "rank": 35,
       "rankTotal": 55,
-      "n7d": 402,
+      "n7d": 403,
       "avg7d": 0.8
     },
     {
@@ -483,10 +483,10 @@
       "wait_see": 0,
       "full": false,
       "score": 1,
-      "txt_date": "2026-11-29T00:45:03",
+      "txt_date": "2026-11-29T01:00:02",
       "rank": 45,
       "rankTotal": 55,
-      "n7d": 402,
+      "n7d": 403,
       "avg7d": 3.1
     },
     {
@@ -501,10 +501,10 @@
       "wait_see": 1,
       "full": false,
       "score": 1,
-      "txt_date": "2026-11-29T00:45:03",
+      "txt_date": "2026-11-29T01:00:02",
       "rank": 46,
       "rankTotal": 55,
-      "n7d": 402,
+      "n7d": 403,
       "avg7d": 1.7
     },
     {
@@ -519,11 +519,11 @@
       "wait_see": 1,
       "full": false,
       "score": 45,
-      "txt_date": "2026-11-29T00:45:03",
+      "txt_date": "2026-11-29T01:00:02",
       "rank": 3,
       "rankTotal": 55,
-      "n7d": 402,
-      "avg7d": 79.8
+      "n7d": 403,
+      "avg7d": 79.7
     },
     {
       "id": "1135050020",
@@ -537,10 +537,10 @@
       "wait_see": 1,
       "full": false,
       "score": 3,
-      "txt_date": "2026-11-29T00:45:03",
+      "txt_date": "2026-11-29T01:00:02",
       "rank": 36,
       "rankTotal": 55,
-      "n7d": 402,
+      "n7d": 403,
       "avg7d": 3.3
     },
     {
@@ -555,10 +555,10 @@
       "wait_see": 1,
       "full": false,
       "score": 1,
-      "txt_date": "2026-11-29T00:45:03",
+      "txt_date": "2026-11-29T01:00:02",
       "rank": 47,
       "rankTotal": 55,
-      "n7d": 402,
+      "n7d": 403,
       "avg7d": 10.3
     },
     {
@@ -573,10 +573,10 @@
       "wait_see": 0,
       "full": false,
       "score": 0,
-      "txt_date": "2026-11-29T00:45:03",
+      "txt_date": "2026-11-29T01:00:02",
       "rank": 51,
       "rankTotal": 55,
-      "n7d": 402,
+      "n7d": 403,
       "avg7d": 1.1
     },
     {
@@ -591,10 +591,10 @@
       "wait_see": 1,
       "full": false,
       "score": 9,
-      "txt_date": "2026-11-29T00:45:03",
+      "txt_date": "2026-11-29T01:00:02",
       "rank": 25,
       "rankTotal": 55,
-      "n7d": 402,
+      "n7d": 403,
       "avg7d": 11.1
     },
     {
@@ -609,10 +609,10 @@
       "wait_see": 1,
       "full": false,
       "score": 1,
-      "txt_date": "2026-11-29T00:45:03",
+      "txt_date": "2026-11-29T01:00:02",
       "rank": 48,
       "rankTotal": 55,
-      "n7d": 402,
+      "n7d": 403,
       "avg7d": 1.2
     },
     {
@@ -627,10 +627,10 @@
       "wait_see": 1,
       "full": false,
       "score": 1,
-      "txt_date": "2026-11-29T00:45:03",
+      "txt_date": "2026-11-29T01:00:02",
       "rank": 49,
       "rankTotal": 55,
-      "n7d": 402,
+      "n7d": 403,
       "avg7d": 3.6
     },
     {
@@ -645,10 +645,10 @@
       "wait_see": 0,
       "full": false,
       "score": 0,
-      "txt_date": "2026-11-29T00:45:03",
+      "txt_date": "2026-11-29T01:00:02",
       "rank": 52,
       "rankTotal": 55,
-      "n7d": 402,
+      "n7d": 403,
       "avg7d": 5.8
     },
     {
@@ -663,10 +663,10 @@
       "wait_see": 1,
       "full": false,
       "score": 2,
-      "txt_date": "2026-11-29T00:45:03",
+      "txt_date": "2026-11-29T01:00:02",
       "rank": 42,
       "rankTotal": 55,
-      "n7d": 402,
+      "n7d": 403,
       "avg7d": 2
     },
     {
@@ -681,10 +681,10 @@
       "wait_see": 1,
       "full": false,
       "score": 3,
-      "txt_date": "2026-11-29T00:45:03",
+      "txt_date": "2026-11-29T01:00:02",
       "rank": 37,
       "rankTotal": 55,
-      "n7d": 402,
+      "n7d": 403,
       "avg7d": 11.7
     },
     {
@@ -699,7 +699,7 @@
       "wait_see": null,
       "full": false,
       "score": null,
-      "txt_date": "2026-11-29T00:45:03",
+      "txt_date": "2026-11-29T01:00:02",
       "n7d": 0,
       "avg7d": null
     },
@@ -715,10 +715,10 @@
       "wait_see": 0,
       "full": false,
       "score": 0,
-      "txt_date": "2026-11-29T00:45:03",
+      "txt_date": "2026-11-29T01:00:02",
       "rank": 53,
       "rankTotal": 55,
-      "n7d": 402,
+      "n7d": 403,
       "avg7d": 1.1
     },
     {
@@ -733,7 +733,7 @@
       "wait_see": null,
       "full": false,
       "score": null,
-      "txt_date": "2026-11-29T00:45:03",
+      "txt_date": "2026-11-29T01:00:02",
       "n7d": 0,
       "avg7d": null
     },
@@ -749,11 +749,11 @@
       "wait_see": 2,
       "full": false,
       "score": 4,
-      "txt_date": "2026-11-29T00:45:03",
+      "txt_date": "2026-11-29T01:00:02",
       "rank": 32,
       "rankTotal": 55,
-      "n7d": 402,
-      "avg7d": 15.2
+      "n7d": 403,
+      "avg7d": 15.1
     },
     {
       "id": "1317050017",
@@ -767,10 +767,10 @@
       "wait_see": 11,
       "full": false,
       "score": 15,
-      "txt_date": "2026-11-29T00:45:03",
+      "txt_date": "2026-11-29T01:00:02",
       "rank": 17,
       "rankTotal": 55,
-      "n7d": 402,
+      "n7d": 403,
       "avg7d": 25.6
     },
     {
@@ -785,10 +785,10 @@
       "wait_see": 1,
       "full": false,
       "score": 1,
-      "txt_date": "2026-11-29T00:45:03",
+      "txt_date": "2026-11-29T01:00:02",
       "rank": 50,
       "rankTotal": 55,
-      "n7d": 402,
+      "n7d": 403,
       "avg7d": 4.5
     },
     {
@@ -803,10 +803,10 @@
       "wait_see": 1,
       "full": false,
       "score": 2,
-      "txt_date": "2026-11-29T00:45:03",
+      "txt_date": "2026-11-29T01:00:02",
       "rank": 43,
       "rankTotal": 55,
-      "n7d": 402,
+      "n7d": 403,
       "avg7d": 2
     },
     {
@@ -821,10 +821,10 @@
       "wait_see": 2,
       "full": false,
       "score": 23,
-      "txt_date": "2026-11-29T00:45:03",
+      "txt_date": "2026-11-29T01:00:02",
       "rank": 9,
       "rankTotal": 55,
-      "n7d": 402,
+      "n7d": 403,
       "avg7d": 37.6
     },
     {
@@ -839,10 +839,10 @@
       "wait_see": 1,
       "full": false,
       "score": 8,
-      "txt_date": "2026-11-29T00:45:03",
+      "txt_date": "2026-11-29T01:00:02",
       "rank": 27,
       "rankTotal": 55,
-      "n7d": 402,
+      "n7d": 403,
       "avg7d": 12.5
     },
     {
@@ -857,10 +857,10 @@
       "wait_see": 2,
       "full": false,
       "score": 3,
-      "txt_date": "2026-11-29T00:45:03",
+      "txt_date": "2026-11-29T01:00:02",
       "rank": 38,
       "rankTotal": 55,
-      "n7d": 402,
+      "n7d": 403,
       "avg7d": 14
     },
     {
@@ -875,10 +875,10 @@
       "wait_see": 0,
       "full": false,
       "score": 3,
-      "txt_date": "2026-11-29T00:45:03",
+      "txt_date": "2026-11-29T01:00:02",
       "rank": 39,
       "rankTotal": 55,
-      "n7d": 402,
+      "n7d": 403,
       "avg7d": 5.3
     },
     {
@@ -893,10 +893,10 @@
       "wait_see": 0,
       "full": false,
       "score": 4,
-      "txt_date": "2026-11-29T00:45:03",
+      "txt_date": "2026-11-29T01:00:02",
       "rank": 33,
       "rankTotal": 55,
-      "n7d": 402,
+      "n7d": 403,
       "avg7d": 13.4
     },
     {
@@ -911,10 +911,10 @@
       "wait_see": 3,
       "full": false,
       "score": 23,
-      "txt_date": "2026-11-29T00:45:03",
+      "txt_date": "2026-11-29T01:00:02",
       "rank": 10,
       "rankTotal": 55,
-      "n7d": 402,
+      "n7d": 403,
       "avg7d": 29.7
     },
     {
@@ -929,10 +929,10 @@
       "wait_see": 1,
       "full": false,
       "score": 24,
-      "txt_date": "2026-11-29T00:45:03",
+      "txt_date": "2026-11-29T01:00:02",
       "rank": 8,
       "rankTotal": 55,
-      "n7d": 402,
+      "n7d": 403,
       "avg7d": 37.6
     },
     {
@@ -947,11 +947,11 @@
       "wait_see": 0,
       "full": false,
       "score": 2,
-      "txt_date": "2026-11-29T00:45:03",
+      "txt_date": "2026-11-29T01:00:02",
       "rank": 44,
       "rankTotal": 55,
-      "n7d": 402,
-      "avg7d": 8.9
+      "n7d": 403,
+      "avg7d": 8.8
     },
     {
       "id": "1142100017",
@@ -965,10 +965,10 @@
       "wait_see": 2,
       "full": false,
       "score": 46,
-      "txt_date": "2026-11-29T00:45:03",
+      "txt_date": "2026-11-29T01:00:02",
       "rank": 2,
       "rankTotal": 55,
-      "n7d": 402,
+      "n7d": 403,
       "avg7d": 51.9
     },
     {
@@ -983,10 +983,10 @@
       "wait_see": 1,
       "full": false,
       "score": 3,
-      "txt_date": "2026-11-29T00:45:03",
+      "txt_date": "2026-11-29T01:00:02",
       "rank": 40,
       "rankTotal": 55,
-      "n7d": 402,
+      "n7d": 403,
       "avg7d": 10.7
     },
     {
@@ -1001,10 +1001,10 @@
       "wait_see": 0,
       "full": false,
       "score": 0,
-      "txt_date": "2026-11-29T00:45:03",
+      "txt_date": "2026-11-29T01:00:02",
       "rank": 54,
       "rankTotal": 55,
-      "n7d": 402,
+      "n7d": 403,
       "avg7d": 12.4
     },
     {
@@ -1019,11 +1019,11 @@
       "wait_see": 3,
       "full": false,
       "score": 18,
-      "txt_date": "2026-11-29T00:45:03",
+      "txt_date": "2026-11-29T01:00:02",
       "rank": 15,
       "rankTotal": 55,
-      "n7d": 402,
-      "avg7d": 46.7
+      "n7d": 403,
+      "avg7d": 46.6
     },
     {
       "id": "1145010010",
@@ -1037,10 +1037,10 @@
       "wait_see": 0,
       "full": false,
       "score": 21,
-      "txt_date": "2026-11-29T00:45:03",
+      "txt_date": "2026-11-29T01:00:02",
       "rank": 13,
       "rankTotal": 55,
-      "n7d": 402,
+      "n7d": 403,
       "avg7d": 30.7
     },
     {
@@ -1055,10 +1055,10 @@
       "wait_see": 0,
       "full": false,
       "score": 0,
-      "txt_date": "2026-11-29T00:45:03",
+      "txt_date": "2026-11-29T01:00:02",
       "rank": 55,
       "rankTotal": 55,
-      "n7d": 402,
+      "n7d": 403,
       "avg7d": 5.2
     }
   ],
@@ -1071,8 +1071,8 @@
         "部立桃園",
         "林口長庚"
       ],
-      "n7d": 402,
-      "avg7d": 59.5
+      "n7d": 403,
+      "avg7d": 59.4
     },
     {
       "region": "台南",
@@ -1082,7 +1082,7 @@
         "成大醫院",
         "永康奇美"
       ],
-      "n7d": 402,
+      "n7d": 403,
       "avg7d": 33.7
     },
     {
@@ -1095,8 +1095,8 @@
         "義大醫院",
         "高醫"
       ],
-      "n7d": 402,
-      "avg7d": 36.8
+      "n7d": 403,
+      "avg7d": 36.7
     },
     {
       "region": "花蓮",
@@ -1105,7 +1105,7 @@
       "hospitals": [
         "花蓮慈濟"
       ],
-      "n7d": 402,
+      "n7d": 403,
       "avg7d": 30.7
     },
     {
@@ -1122,7 +1122,7 @@
         "部立雙和",
         "輔大"
       ],
-      "n7d": 402,
+      "n7d": 403,
       "avg7d": 26.8
     },
     {
@@ -1141,8 +1141,8 @@
         "北醫",
         "萬芳"
       ],
-      "n7d": 402,
-      "avg7d": 23.8
+      "n7d": 403,
+      "avg7d": 23.7
     },
     {
       "region": "基隆",
@@ -1151,7 +1151,7 @@
       "hospitals": [
         "基隆長庚"
       ],
-      "n7d": 402,
+      "n7d": 403,
       "avg7d": 19.7
     },
     {
@@ -1161,7 +1161,7 @@
       "hospitals": [
         "臺大雲林"
       ],
-      "n7d": 402,
+      "n7d": 403,
       "avg7d": 12.5
     },
     {
@@ -1172,7 +1172,7 @@
         "陽交大附醫",
         "博愛"
       ],
-      "n7d": 402,
+      "n7d": 403,
       "avg7d": 4.5
     },
     {
@@ -1189,7 +1189,7 @@
         "澄清中港",
         "大甲光田"
       ],
-      "n7d": 402,
+      "n7d": 403,
       "avg7d": 8.2
     },
     {
@@ -1202,7 +1202,7 @@
         "新竹馬偕",
         "新竹馬偕兒童醫院"
       ],
-      "n7d": 402,
+      "n7d": 403,
       "avg7d": 4.5
     },
     {
@@ -1214,7 +1214,7 @@
         "嘉義長庚",
         "大林慈濟"
       ],
-      "n7d": 402,
+      "n7d": 403,
       "avg7d": 10.9
     },
     {
@@ -1225,7 +1225,7 @@
         "為恭",
         "大千"
       ],
-      "n7d": 402,
+      "n7d": 403,
       "avg7d": 6.8
     },
     {
@@ -1237,7 +1237,7 @@
         "彰基",
         "彰濱秀傳"
       ],
-      "n7d": 402,
+      "n7d": 403,
       "avg7d": 6.2
     },
     {
@@ -1248,8 +1248,8 @@
         "安泰",
         "屏基"
       ],
-      "n7d": 402,
-      "avg7d": 10.7
+      "n7d": 403,
+      "avg7d": 10.6
     },
     {
       "region": "南投",
@@ -1258,7 +1258,7 @@
       "hospitals": [
         "部立南投"
       ],
-      "n7d": 402,
+      "n7d": 403,
       "avg7d": 1.1
     },
     {
@@ -1268,7 +1268,7 @@
       "hospitals": [
         "台東馬偕"
       ],
-      "n7d": 402,
+      "n7d": 403,
       "avg7d": 5.2
     }
   ]
