@@ -84,6 +84,26 @@ describe('findHospital()', () => {
   });
 });
 
+describe('findHospital() 正規化與縣市規則（2026-12-09 重複建檔修正）', () => {
+  const hs = [
+    { id: 'pu', name: '台中榮總埔里分院', aliases: ['埔榮'], region: '南投' },
+    { id: 'tc', name: '台中榮總', aliases: [], region: '台中' },
+    { id: 'mn', name: '門諾醫院', aliases: ['門諾'], region: '花蓮' },
+    { id: 'mk', name: '馬偕醫院', aliases: [], region: '台北' },
+    { id: 'tn', name: '台南市立醫院', aliases: [], region: '台南' },
+    { id: 'vh', name: '台北榮總', aliases: [], region: '台北' }
+  ];
+  test('臺／台、榮民總醫院／榮總視為相同', () =>
+    assert.equal(findHospital(hs, '臺中榮民總醫院埔里分院', '南投').id, 'pu'));
+  test('同縣市「縣市名＋同名」', () => assert.equal(findHospital(hs, '花蓮門諾醫院', '花蓮').id, 'mn'));
+  test('不同縣市不套縣市規則（台東馬偕≠台北馬偕）', () => assert.equal(findHospital(hs, '台東馬偕醫院', '台東'), undefined));
+  test('總院不吃分院', () => {
+    assert.equal(findHospital(hs, '臺南市立安南醫院', '台南'), undefined);
+    assert.equal(findHospital(hs, '臺北榮民總醫院新竹分院', '新竹'), undefined);
+  });
+  test('沒給 region 時不套縣市規則', () => assert.equal(findHospital(hs, '花蓮門諾醫院'), undefined));
+});
+
 describe('isSameSalary()', () => {
   test('null / 0 / undefined 視為相同', () => {
     assert.equal(isSameSalary({ s15: 45, s14: null }, { s15: 45, s14: 0 }), true);

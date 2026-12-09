@@ -36,12 +36,20 @@ export function parseAIResult(result) {
   return parsed;
 }
 
-// 醫院比對：完全相同 → aliases → 去掉「醫院」後互相包含（雙方都 > 2 字）。
-// ⚠️ 第三條是模糊比對，find() 取第一個命中，分院／本院可能誤配（見 docs/review 報告 M-5）。
-export function findHospital(hospitals, inputName) {
+// 醫院比對：完全相同 → aliases → 正規化後相同 → 同縣市「縣市名＋同名」→ 去掉「醫院」後互相包含（雙方都 > 2 字）。
+// ⚠️ 最後一條是模糊比對，find() 取第一個命中，分院／本院可能誤配（見 docs/review 報告 M-5）。
+// 2026-12-09：「臺中榮民總醫院埔里分院」≠「台中榮總埔里分院」、「花蓮門諾」vs「門諾」（2 字被長度門檻擋）各多建一筆重複醫院 → 補正規化與縣市規則。
+// 不放寬一般包含：總院會吃掉分院（台北榮總≠新竹分院、奇美≠柳營分院、台南市立≠安南）；縣市規則限同縣市（台東馬偕≠台北馬偕）。
+const normName = s => s.replace(/臺/g, '台').replace(/榮民總醫院/g, '榮總').replace(/醫院|紀念/g, '');
+const CITY_PREFIX = /^(基隆|台北|新北|桃園|新竹|苗栗|台中|彰化|南投|雲林|嘉義|台南|高雄|屏東|宜蘭|花蓮|台東|澎湖|金門|連江)/;
+export function findHospital(hospitals, inputName, region = null) {
   return hospitals.find(h => {
     if (h.name === inputName) return true;
     if (h.aliases && h.aliases.some(a => a === inputName)) return true;
+    const m1 = normName(h.name), m2 = normName(inputName);
+    if (m1 === m2 && m1.length > 2) return true;   // 2 字簡稱（馬偕）不靠正規化配，台北／台東／新竹都有
+    if (region && h.region === region && m1 !== m2 && m1.length >= 2 && m2.length >= 2 &&
+        (m1.replace(CITY_PREFIX, '') === m2 || m2.replace(CITY_PREFIX, '') === m1)) return true;
     const n1 = h.name.replace(/醫院/g, '');
     const n2 = inputName.replace(/醫院/g, '');
     if (n1.length > 2 && n2.length > 2 && (n1.includes(n2) || n2.includes(n1))) return true;

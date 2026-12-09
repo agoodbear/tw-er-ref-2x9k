@@ -140,6 +140,7 @@ async function fetchPostTexts() {
     const scrollRounds = Math.min(Math.ceil(DAYS * 20), 200);
     const OLDER_NEEDED = 3, STALL_LIMIT = 10;
     let olderSeen = 0, stall = 0, maxAge = 0;
+    // 2026-12-09：只算「比窗口舊、但不超過 30 天」的貼文；置頂／推薦的幾個月前舊文（5/14、9/30）曾讓 --days 24 只捲到 18 天前就停
     const olderKeys = new Set();   // 同一篇的「截斷版」與「展開版」會是兩段，用開頭 30 字合併計數
     // ageDays（相對時間 → 天數）在 lib/salary.mjs，有單元測試
     // 去重 key = 全文 hash。virtual scroll 重複讀到同一篇（全文相同）→ 同 hash 去掉；
@@ -152,7 +153,8 @@ async function fetchPostTexts() {
       // Step A: 展開當前可見的「查看更多」
       await page.evaluate(() => {
         // FB m 版的「查看更多」按鈕在 span.f1 或文字包含「查看更多」的元素
-        document.querySelectorAll('span.f1, a, div[role="button"]').forEach(el => {
+        // 2026-11 FB 改版後「查看更多」變成 <button class="native-text truncatable-text-affordance">
+        document.querySelectorAll('button, span.f1, a, div[role="button"]').forEach(el => {
           const t = (el.textContent || '').trim();
           if (t === '查看更多' || t === '……查看更多' || t === 'See more' || t === 'See More') {
             const rect = el.getBoundingClientRect();
@@ -168,10 +170,17 @@ async function fetchPostTexts() {
       // Step B: 讀取當前可見的貼文內容 + 時間戳
       const visiblePosts = await page.evaluate(() => {
         const results = [];
-        document.querySelectorAll('div.native-text').forEach(el => {
+        // 2026-11-23 起 FB 改版：貼文內文不再是 div.native-text，而是
+        // <div data-truncatable-text-expand-label="查看更多"> 裡的 <span class="native-text">，
+        // 全文已在 DOM（收合只是 CSS 限 3 行）。舊版只讀 div.native-text → 連三週只抓到留言／連結碎片。
+        // 改成：讀「貼文內文容器」＋任何 .native-text，並略過被外層同類元素包住的（避免重複）。
+        const SEL = '[data-truncatable-text-expand-label], .native-text';
+        document.querySelectorAll(SEL).forEach(el => {
+          if (el.tagName === 'BUTTON') return;
+          if (el.parentElement && el.parentElement.closest(SEL)) return;
           const rect = el.getBoundingClientRect();
           if (rect.height > 0 && rect.top > -500 && rect.top < window.innerHeight + 500) {
-            const text = el.textContent || '';
+            const text = (el.textContent || '').replace(/(?:查看更多|顯示更少)\s*$/, '');
             if (text.length > 30) {
               // 往上找時間戳：通常在同一個貼文容器內的上方
               let timeText = '';
@@ -200,7 +209,7 @@ async function fetchPostTexts() {
         if (!seenHashes.has(key)) {
           seenHashes.add(key);
           const age = ageDays(post.timeText);
-          if (age != null) { maxAge = Math.max(maxAge, age); if (age > DAYS) { olderKeys.add(post.text.slice(0, 30)); olderSeen = olderKeys.size; } }
+          if (age != null) { maxAge = Math.max(maxAge, age); if (age > DAYS && age <= DAYS + 30) { olderKeys.add(post.text.slice(0, 30)); olderSeen = olderKeys.size; } }
           // 在文字前面加上時間標記，讓 AI 可以參考
           const withTime = post.timeText
             ? `[貼文時間：${post.timeText}]\n${post.text}`
@@ -234,6 +243,13 @@ async function fetchPostTexts() {
     const rawPath = join(RESULTS_DIR, `raw-${new Date().toISOString().slice(0, 10)}.json`);
     writeFileSync(rawPath, JSON.stringify(posts, null, 2));
     log(`   💾 原始文字存於：${rawPath}`);
+
+    // 品質閘：FB 改版讀不到內文時只剩留言／連結碎片（11-23～12-07 最長一段僅 75–159 字），
+    // 卻會被當成「本週無新貼文」回報成功。歷來正常週最長一段 ≥1,100 字 → 最長 <300 字視為爬取失敗。
+    const maxLen = posts.reduce((m, p) => Math.max(m, p.length), 0);
+    if (posts.length === 0 || maxLen < 300) {
+      throw new Error(`SCRAPE_SUSPECT：收集 ${posts.length} 段、最長僅 ${maxLen} 字，疑似 FB 改版讀不到貼文內文（raw 已存 ${rawPath}）`);
+    }
 
     return posts;
 
@@ -387,8 +403,8 @@ async function writeToSupabase(entries) {
     try {
       const inputName = entry.hospital;
 
-      // 完全匹配 → aliases（Supabase 維護）→ 去掉「醫院」後互相包含；見 lib/salary.mjs
-      let hospital = findHospital(hospitals, inputName);
+      // 完全匹配 → aliases（Supabase 維護）→ 正規化／同縣市縣市名＋同名／去掉「醫院」後互相包含；見 lib/salary.mjs
+      let hospital = findHospital(hospitals, inputName, entry.region);
 
       if (hospital) {
         const current = currentData.find(d => d.hospital === hospital.name);
@@ -547,7 +563,7 @@ async function main() {
       console.error(`\n❌ Pipeline 失敗（第 ${attempt} 次）: ${err.message}`);
 
       // 2026-10-31：瀏覽器不見／cookie 過期不是暫時性錯誤，等 1 小時也不會好，還會撞 wrapper 30 分鐘逾時而看不到真因。
-      if (/Executable doesn't exist|Cookie 已過期/.test(err.message)) {
+      if (/Executable doesn't exist|Cookie 已過期|SCRAPE_SUSPECT/.test(err.message)) {
         console.error('❌ 非暫時性錯誤，不重試。瀏覽器不見：cd scripts && npx playwright install chromium');
         process.exit(1);
       }
