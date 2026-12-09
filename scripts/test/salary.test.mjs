@@ -77,7 +77,7 @@ describe('findHospital()', () => {
   test('兩字簡稱不做模糊比對', () => assert.equal(findHospital(hospitals, '馬偕'), undefined));
   test('找不到 → undefined', () => assert.equal(findHospital(hospitals, '不存在醫院'), undefined));
   test('aliases 為 null 不會炸', () => assert.equal(findHospital([{ id: 9, name: 'X醫院', aliases: null }], 'Y醫院'), undefined));
-  test('模糊比對會把分院配到本院（已知風險，見報告 M-5）', { todo: '需改成「多命中不猜」' }, () => {
+  test('模糊比對不再把分院配到本院（M-5，2026-12-09 修）', () => {
     // 現況：輸入「馬偕紀念醫院」去「醫院」= '馬偕紀念'，包含於 '台東馬偕紀念' 之中，
     // 於是被配到台東馬偕（id 3），而不是馬偕本院（id 2）→ 薪資寫到錯的醫院。修好後這個 todo 會轉綠。
     assert.notEqual(findHospital(hospitals, '馬偕紀念醫院')?.id, 3);
@@ -100,6 +100,20 @@ describe('findHospital() 正規化與縣市規則（2026-12-09 重複建檔修�
   test('總院不吃分院', () => {
     assert.equal(findHospital(hs, '臺南市立安南醫院', '台南'), undefined);
     assert.equal(findHospital(hs, '臺北榮民總醫院新竹分院', '新竹'), undefined);
+  });
+  test('總院排前面也不會搶走分院（分層比對）', () => {
+    const list = [{ id: 'vgh', name: '台北榮總', aliases: [] }, { id: 'hc', name: '台北榮總新竹分院', aliases: [] }];
+    assert.equal(findHospital(list, '台北榮總新竹分院').id, 'hc');
+    assert.equal(findHospital([list[0]], '台北榮總新竹分院'), undefined);
+    assert.equal(findHospital([list[1]], '台北榮總'), undefined);
+  });
+  test('同縣市簡稱被包含且唯一 → 配對', () =>
+    assert.equal(findHospital(hs, '台灣基督教門諾會醫院', '花蓮').id, 'mn'));
+  test('縣市名不算品牌簡稱（部立花蓮不搶門諾）', () =>
+    assert.equal(findHospital([...hs, { id: 'hl', name: '花蓮醫院', aliases: [], region: '花蓮' }], '花蓮門諾會醫院', '花蓮').id, 'mn'));
+  test('名稱完全相同優先於別人的 aliases', () => {
+    const list = [{ id: 'pk', name: '埔里基督教醫院', aliases: ['南投基督教醫院'] }, { id: 'nt', name: '南投基督教醫院', aliases: [] }];
+    assert.equal(findHospital(list, '南投基督教醫院').id, 'nt');
   });
   test('沒給 region 時不套縣市規則', () => assert.equal(findHospital(hs, '花蓮門諾醫院'), undefined));
 });

@@ -367,7 +367,7 @@ async function writeToSupabase(entries) {
   };
 
   const [hospResp, dashResp, reportsResp] = await Promise.all([
-    fetch(`${SB_URL}/rest/v1/hospitals?select=id,name,aliases`, { headers }),
+    fetch(`${SB_URL}/rest/v1/hospitals?select=id,name,aliases,region`, { headers }),
     fetch(`${SB_URL}/rest/v1/dashboard_data?select=hospital,s10,s12,s14,s15,s16`, { headers }),
     fetch(`${SB_URL}/rest/v1/salary_reports?select=id,hospital_id,source_date`, { headers })
   ]);
