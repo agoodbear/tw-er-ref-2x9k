@@ -1,95 +1,5 @@
 [
   {
-    "sysdate": "2026-10-15 18:00",
-    "regions": [
-      {
-        "region": "桃園",
-        "avgScore": 82,
-        "n": 2
-      },
-      {
-        "region": "台南",
-        "avgScore": 79.5,
-        "n": 2
-      },
-      {
-        "region": "基隆",
-        "avgScore": 47,
-        "n": 1
-      },
-      {
-        "region": "高雄",
-        "avgScore": 44.5,
-        "n": 4
-      },
-      {
-        "region": "新北",
-        "avgScore": 31.9,
-        "n": 8
-      },
-      {
-        "region": "台北",
-        "avgScore": 30.9,
-        "n": 10
-      },
-      {
-        "region": "屏東",
-        "avgScore": 22,
-        "n": 2
-      },
-      {
-        "region": "花蓮",
-        "avgScore": 21,
-        "n": 1
-      },
-      {
-        "region": "台中",
-        "avgScore": 16.4,
-        "n": 8
-      },
-      {
-        "region": "雲林",
-        "avgScore": 13,
-        "n": 1
-      },
-      {
-        "region": "嘉義",
-        "avgScore": 12.7,
-        "n": 3
-      },
-      {
-        "region": "宜蘭",
-        "avgScore": 11,
-        "n": 2
-      },
-      {
-        "region": "彰化",
-        "avgScore": 9.7,
-        "n": 3
-      },
-      {
-        "region": "台東",
-        "avgScore": 8,
-        "n": 1
-      },
-      {
-        "region": "新竹",
-        "avgScore": 6.8,
-        "n": 4
-      },
-      {
-        "region": "苗栗",
-        "avgScore": 6.5,
-        "n": 2
-      },
-      {
-        "region": "南投",
-        "avgScore": 0,
-        "n": 1
-      }
-    ]
-  },
-  {
     "sysdate": "2026-10-15 19:00",
     "regions": [
       {
@@ -269911,6 +269821,96 @@
   },
   {
     "sysdate": "2026-12-14 02:45",
+    "regions": [
+      {
+        "region": "桃園",
+        "avgScore": 89,
+        "n": 2
+      },
+      {
+        "region": "高雄",
+        "avgScore": 50.8,
+        "n": 4
+      },
+      {
+        "region": "花蓮",
+        "avgScore": 34,
+        "n": 1
+      },
+      {
+        "region": "台北",
+        "avgScore": 28.4,
+        "n": 10
+      },
+      {
+        "region": "台南",
+        "avgScore": 28,
+        "n": 2
+      },
+      {
+        "region": "新北",
+        "avgScore": 23.8,
+        "n": 8
+      },
+      {
+        "region": "嘉義",
+        "avgScore": 22.3,
+        "n": 3
+      },
+      {
+        "region": "基隆",
+        "avgScore": 22,
+        "n": 1
+      },
+      {
+        "region": "雲林",
+        "avgScore": 21,
+        "n": 1
+      },
+      {
+        "region": "宜蘭",
+        "avgScore": 13,
+        "n": 2
+      },
+      {
+        "region": "彰化",
+        "avgScore": 11.3,
+        "n": 3
+      },
+      {
+        "region": "新竹",
+        "avgScore": 9.8,
+        "n": 4
+      },
+      {
+        "region": "苗栗",
+        "avgScore": 8.5,
+        "n": 2
+      },
+      {
+        "region": "屏東",
+        "avgScore": 6.5,
+        "n": 2
+      },
+      {
+        "region": "台中",
+        "avgScore": 6,
+        "n": 8
+      },
+      {
+        "region": "台東",
+        "avgScore": 5,
+        "n": 1
+      },
+      {
+        "region": "南投",
+        "avgScore": 0,
+        "n": 1
+      }
+    ]
+  },
+  {
+    "sysdate": "2026-12-14 03:00",
     "regions": [
       {
         "region": "桃園",
