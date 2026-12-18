@@ -1,10 +1,10 @@
 {
-  "sysdate": "2026-12-19 00:15",
-  "fetchedAt": "2026-12-18T16:27:58.650Z",
+  "sysdate": "2026-12-19 00:45",
+  "fetchedAt": "2026-12-18T16:47:48.506Z",
   "window7d": {
     "hours": 168,
     "minN": 84,
-    "snapshots": 458
+    "snapshots": 459
   },
   "hospitals": [
     {
@@ -16,13 +16,13 @@
       "wait_admit": 4,
       "wait_icu": 0,
       "wait_push": 0,
-      "wait_see": 2,
+      "wait_see": 1,
       "full": false,
-      "score": 6,
-      "txt_date": "2026-12-19T00:15:02",
+      "score": 5,
+      "txt_date": "2026-12-19T00:45:02",
       "rank": 38,
       "rankTotal": 55,
-      "n7d": 458,
+      "n7d": 459,
       "avg7d": 8.8
     },
     {
@@ -37,10 +37,10 @@
       "wait_see": 1,
       "full": false,
       "score": 8,
-      "txt_date": "2026-12-19T00:15:02",
-      "rank": 33,
+      "txt_date": "2026-12-19T00:45:03",
+      "rank": 35,
       "rankTotal": 55,
-      "n7d": 458,
+      "n7d": 459,
       "avg7d": 10
     },
     {
@@ -49,16 +49,16 @@
       "region": "台北",
       "areaCode": "01",
       "level": "醫學中心",
-      "wait_admit": 51,
+      "wait_admit": 53,
       "wait_icu": 2,
       "wait_push": 0,
       "wait_see": 0,
       "full": false,
-      "score": 53,
-      "txt_date": "2026-12-19T00:15:02",
+      "score": 55,
+      "txt_date": "2026-12-19T00:45:02",
       "rank": 2,
       "rankTotal": 55,
-      "n7d": 458,
+      "n7d": 459,
       "avg7d": 56.9
     },
     {
@@ -73,7 +73,7 @@
       "wait_see": null,
       "full": false,
       "score": null,
-      "txt_date": "2026-12-19T00:15:02",
+      "txt_date": "2026-12-19T00:45:02",
       "n7d": 0,
       "avg7d": null
     },
@@ -83,16 +83,16 @@
       "region": "宜蘭",
       "areaCode": "34",
       "level": "區域醫院",
-      "wait_admit": 13,
+      "wait_admit": 16,
       "wait_icu": 0,
       "wait_push": 0,
-      "wait_see": 1,
+      "wait_see": 0,
       "full": true,
-      "score": 14,
-      "txt_date": "2026-12-19T00:15:03",
-      "rank": 25,
+      "score": 16,
+      "txt_date": "2026-12-19T00:45:03",
+      "rank": 24,
       "rankTotal": 55,
-      "n7d": 458,
+      "n7d": 459,
       "avg7d": 15
     },
     {
@@ -101,16 +101,16 @@
       "region": "台北",
       "areaCode": "01",
       "level": "醫學中心",
-      "wait_admit": 27,
+      "wait_admit": 28,
       "wait_icu": 1,
       "wait_push": 0,
-      "wait_see": 0,
+      "wait_see": 1,
       "full": false,
-      "score": 28,
-      "txt_date": "2026-12-19T00:15:02",
-      "rank": 10,
+      "score": 30,
+      "txt_date": "2026-12-19T00:45:02",
+      "rank": 8,
       "rankTotal": 55,
-      "n7d": 458,
+      "n7d": 459,
       "avg7d": 38.9
     },
     {
@@ -119,17 +119,17 @@
       "region": "台北",
       "areaCode": "01",
       "level": "醫學中心",
-      "wait_admit": 12,
+      "wait_admit": 13,
       "wait_icu": 0,
       "wait_push": 0,
       "wait_see": 4,
       "full": false,
-      "score": 16,
-      "txt_date": "2026-12-19T00:15:02",
-      "rank": 23,
+      "score": 17,
+      "txt_date": "2026-12-19T00:45:02",
+      "rank": 22,
       "rankTotal": 55,
-      "n7d": 458,
-      "avg7d": 25.5
+      "n7d": 459,
+      "avg7d": 25.4
     },
     {
       "id": "1101020018",
@@ -143,11 +143,11 @@
       "wait_see": 0,
       "full": false,
       "score": 10,
-      "txt_date": "2026-12-19T00:15:02",
-      "rank": 30,
+      "txt_date": "2026-12-19T00:45:02",
+      "rank": 32,
       "rankTotal": 55,
-      "n7d": 458,
-      "avg7d": 19.6
+      "n7d": 459,
+      "avg7d": 19.5
     },
     {
       "id": "1101100011",
@@ -158,13 +158,13 @@
       "wait_admit": 23,
       "wait_icu": 1,
       "wait_push": 0,
-      "wait_see": 2,
+      "wait_see": 3,
       "full": false,
-      "score": 26,
-      "txt_date": "2026-12-19T00:15:02",
-      "rank": 13,
+      "score": 27,
+      "txt_date": "2026-12-19T00:45:02",
+      "rank": 11,
       "rankTotal": 55,
-      "n7d": 458,
+      "n7d": 459,
       "avg7d": 51.9
     },
     {
@@ -179,7 +179,7 @@
       "wait_see": null,
       "full": false,
       "score": null,
-      "txt_date": "2026-12-19T00:15:02",
+      "txt_date": "2026-12-19T00:45:02",
       "n7d": 0,
       "avg7d": null
     },
@@ -193,12 +193,12 @@
       "wait_icu": 0,
       "wait_push": 0,
       "wait_see": 1,
-      "full": true,
+      "full": false,
       "score": 19,
-      "txt_date": "2026-12-19T00:15:02",
-      "rank": 22,
+      "txt_date": "2026-12-19T00:45:02",
+      "rank": 20,
       "rankTotal": 55,
-      "n7d": 458,
+      "n7d": 459,
       "avg7d": 21.1
     },
     {
@@ -207,16 +207,16 @@
       "region": "台北",
       "areaCode": "01",
       "level": "區域醫院",
-      "wait_admit": 2,
+      "wait_admit": 3,
       "wait_icu": 1,
       "wait_push": 0,
-      "wait_see": 1,
+      "wait_see": 0,
       "full": false,
       "score": 4,
-      "txt_date": "2026-12-19T00:15:02",
+      "txt_date": "2026-12-19T00:45:02",
       "rank": 40,
       "rankTotal": 55,
-      "n7d": 458,
+      "n7d": 459,
       "avg7d": 4.9
     },
     {
@@ -225,16 +225,16 @@
       "region": "基隆",
       "areaCode": "11",
       "level": "區域醫院",
-      "wait_admit": 15,
+      "wait_admit": 16,
       "wait_icu": 1,
-      "wait_push": 1,
-      "wait_see": 3,
+      "wait_push": 0,
+      "wait_see": 0,
       "full": false,
-      "score": 20,
-      "txt_date": "2026-12-19T00:15:02",
-      "rank": 21,
+      "score": 17,
+      "txt_date": "2026-12-19T00:45:03",
+      "rank": 23,
       "rankTotal": 55,
-      "n7d": 458,
+      "n7d": 459,
       "avg7d": 17.5
     },
     {
@@ -243,16 +243,16 @@
       "region": "新北",
       "areaCode": "31",
       "level": "醫學中心",
-      "wait_admit": 10,
-      "wait_icu": 2,
-      "wait_push": 19,
-      "wait_see": 3,
+      "wait_admit": 12,
+      "wait_icu": 0,
+      "wait_push": 22,
+      "wait_see": 0,
       "full": false,
       "score": 34,
-      "txt_date": "2026-12-19T00:15:02",
+      "txt_date": "2026-12-19T00:45:03",
       "rank": 4,
       "rankTotal": 55,
-      "n7d": 458,
+      "n7d": 459,
       "avg7d": 39.4
     },
     {
@@ -264,13 +264,13 @@
       "wait_admit": 8,
       "wait_icu": 3,
       "wait_push": 0,
-      "wait_see": 1,
+      "wait_see": 2,
       "full": false,
-      "score": 12,
-      "txt_date": "2026-12-19T00:15:02",
+      "score": 13,
+      "txt_date": "2026-12-19T00:45:03",
       "rank": 27,
       "rankTotal": 55,
-      "n7d": 458,
+      "n7d": 459,
       "avg7d": 15.7
     },
     {
@@ -279,16 +279,16 @@
       "region": "新北",
       "areaCode": "31",
       "level": "醫學中心",
-      "wait_admit": 9,
-      "wait_icu": 0,
+      "wait_admit": 8,
+      "wait_icu": 1,
       "wait_push": 0,
       "wait_see": 2,
       "full": false,
       "score": 11,
-      "txt_date": "2026-12-19T00:15:02",
-      "rank": 28,
+      "txt_date": "2026-12-19T00:45:03",
+      "rank": 29,
       "rankTotal": 55,
-      "n7d": 458,
+      "n7d": 459,
       "avg7d": 18
     },
     {
@@ -300,13 +300,13 @@
       "wait_admit": 24,
       "wait_icu": 0,
       "wait_push": 0,
-      "wait_see": 7,
+      "wait_see": 1,
       "full": false,
-      "score": 31,
-      "txt_date": "2026-12-19T00:15:02",
-      "rank": 6,
+      "score": 25,
+      "txt_date": "2026-12-19T00:45:03",
+      "rank": 14,
       "rankTotal": 55,
-      "n7d": 458,
+      "n7d": 459,
       "avg7d": 27.9
     },
     {
@@ -315,16 +315,16 @@
       "region": "宜蘭",
       "areaCode": "34",
       "level": "區域醫院",
-      "wait_admit": 9,
+      "wait_admit": 12,
       "wait_icu": 0,
       "wait_push": 0,
-      "wait_see": 1,
+      "wait_see": 0,
       "full": false,
-      "score": 10,
-      "txt_date": "2026-12-19T00:15:03",
-      "rank": 31,
+      "score": 12,
+      "txt_date": "2026-12-19T00:45:03",
+      "rank": 28,
       "rankTotal": 55,
-      "n7d": 458,
+      "n7d": 459,
       "avg7d": 9.4
     },
     {
@@ -336,13 +336,13 @@
       "wait_admit": 7,
       "wait_icu": 0,
       "wait_push": 0,
-      "wait_see": 7,
+      "wait_see": 8,
       "full": false,
-      "score": 14,
-      "txt_date": "2026-12-19T00:15:02",
-      "rank": 26,
+      "score": 15,
+      "txt_date": "2026-12-19T00:45:03",
+      "rank": 25,
       "rankTotal": 55,
-      "n7d": 458,
+      "n7d": 459,
       "avg7d": 15.6
     },
     {
@@ -354,14 +354,14 @@
       "wait_admit": 21,
       "wait_icu": 0,
       "wait_push": 0,
-      "wait_see": 1,
+      "wait_see": 0,
       "full": false,
-      "score": 22,
-      "txt_date": "2026-12-19T00:15:02",
-      "rank": 18,
+      "score": 21,
+      "txt_date": "2026-12-19T00:45:02",
+      "rank": 17,
       "rankTotal": 55,
-      "n7d": 458,
-      "avg7d": 25.2
+      "n7d": 459,
+      "avg7d": 25.1
     },
     {
       "id": "1301200010",
@@ -372,13 +372,13 @@
       "wait_admit": 28,
       "wait_icu": 0,
       "wait_push": 0,
-      "wait_see": 2,
+      "wait_see": 3,
       "full": false,
-      "score": 30,
-      "txt_date": "2026-12-19T00:15:02",
-      "rank": 8,
+      "score": 31,
+      "txt_date": "2026-12-19T00:45:02",
+      "rank": 7,
       "rankTotal": 55,
-      "n7d": 458,
+      "n7d": 459,
       "avg7d": 29.7
     },
     {
@@ -390,14 +390,14 @@
       "wait_admit": 28,
       "wait_icu": 0,
       "wait_push": 0,
-      "wait_see": 2,
+      "wait_see": 1,
       "full": false,
-      "score": 30,
-      "txt_date": "2026-12-19T00:15:02",
+      "score": 29,
+      "txt_date": "2026-12-19T00:45:03",
       "rank": 9,
       "rankTotal": 55,
-      "n7d": 458,
-      "avg7d": 37.5
+      "n7d": 459,
+      "avg7d": 37.4
     },
     {
       "id": "1331160010",
@@ -405,16 +405,16 @@
       "region": "新北",
       "areaCode": "31",
       "level": "區域醫院",
-      "wait_admit": 17,
+      "wait_admit": 16,
       "wait_icu": 0,
       "wait_push": 0,
-      "wait_see": 6,
+      "wait_see": 3,
       "full": true,
-      "score": 23,
-      "txt_date": "2026-12-19T00:15:02",
-      "rank": 17,
+      "score": 19,
+      "txt_date": "2026-12-19T00:45:03",
+      "rank": 21,
       "rankTotal": 55,
-      "n7d": 458,
+      "n7d": 459,
       "avg7d": 29.8
     },
     {
@@ -423,17 +423,17 @@
       "region": "桃園",
       "areaCode": "32",
       "level": "區域醫院",
-      "wait_admit": 18,
+      "wait_admit": 19,
       "wait_icu": 2,
       "wait_push": 0,
-      "wait_see": 6,
+      "wait_see": 1,
       "full": true,
-      "score": 26,
-      "txt_date": "2026-12-19T00:15:02",
-      "rank": 14,
+      "score": 22,
+      "txt_date": "2026-12-19T00:45:03",
+      "rank": 16,
       "rankTotal": 55,
-      "n7d": 458,
-      "avg7d": 34.8
+      "n7d": 459,
+      "avg7d": 34.7
     },
     {
       "id": "0412040012",
@@ -442,15 +442,15 @@
       "areaCode": "12",
       "level": "醫學中心",
       "wait_admit": 19,
-      "wait_icu": 1,
+      "wait_icu": 0,
       "wait_push": 2,
       "wait_see": 0,
       "full": true,
-      "score": 22,
-      "txt_date": "2026-12-19T00:15:02",
-      "rank": 19,
+      "score": 21,
+      "txt_date": "2026-12-19T00:45:03",
+      "rank": 18,
       "rankTotal": 55,
-      "n7d": 458,
+      "n7d": 459,
       "avg7d": 20.8
     },
     {
@@ -462,13 +462,13 @@
       "wait_admit": 2,
       "wait_icu": 0,
       "wait_push": 0,
-      "wait_see": 0,
+      "wait_see": 1,
       "full": false,
-      "score": 2,
-      "txt_date": "2026-12-19T00:15:02",
-      "rank": 43,
+      "score": 3,
+      "txt_date": "2026-12-19T00:45:03",
+      "rank": 41,
       "rankTotal": 55,
-      "n7d": 458,
+      "n7d": 459,
       "avg7d": 4.4
     },
     {
@@ -480,13 +480,13 @@
       "wait_admit": 6,
       "wait_icu": 1,
       "wait_push": 0,
-      "wait_see": 0,
+      "wait_see": 3,
       "full": false,
-      "score": 7,
-      "txt_date": "2026-12-19T00:15:02",
-      "rank": 35,
+      "score": 10,
+      "txt_date": "2026-12-19T00:45:03",
+      "rank": 33,
       "rankTotal": 55,
-      "n7d": 458,
+      "n7d": 459,
       "avg7d": 9.7
     },
     {
@@ -495,16 +495,16 @@
       "region": "新竹",
       "areaCode": "12",
       "level": "區域醫院",
-      "wait_admit": 0,
+      "wait_admit": 2,
       "wait_icu": 0,
       "wait_push": 0,
-      "wait_see": 2,
+      "wait_see": 1,
       "full": false,
-      "score": 2,
-      "txt_date": "2026-12-19T00:15:02",
-      "rank": 44,
+      "score": 3,
+      "txt_date": "2026-12-19T00:45:03",
+      "rank": 42,
       "rankTotal": 55,
-      "n7d": 458,
+      "n7d": 459,
       "avg7d": 2.7
     },
     {
@@ -513,17 +513,17 @@
       "region": "桃園",
       "areaCode": "32",
       "level": "醫學中心",
-      "wait_admit": 54,
+      "wait_admit": 56,
       "wait_icu": 2,
       "wait_push": 0,
-      "wait_see": 4,
+      "wait_see": 3,
       "full": false,
-      "score": 60,
-      "txt_date": "2026-12-19T00:15:02",
+      "score": 61,
+      "txt_date": "2026-12-19T00:45:03",
       "rank": 1,
       "rankTotal": 55,
-      "n7d": 458,
-      "avg7d": 93.7
+      "n7d": 459,
+      "avg7d": 93.6
     },
     {
       "id": "1135050020",
@@ -531,16 +531,16 @@
       "region": "苗栗",
       "areaCode": "35",
       "level": "區域醫院",
-      "wait_admit": 2,
+      "wait_admit": 3,
       "wait_icu": 0,
       "wait_push": 0,
       "wait_see": 0,
       "full": false,
-      "score": 2,
-      "txt_date": "2026-12-19T00:15:02",
-      "rank": 45,
+      "score": 3,
+      "txt_date": "2026-12-19T00:45:03",
+      "rank": 43,
       "rankTotal": 55,
-      "n7d": 458,
+      "n7d": 459,
       "avg7d": 4.4
     },
     {
@@ -555,10 +555,10 @@
       "wait_see": 0,
       "full": false,
       "score": 1,
-      "txt_date": "2026-12-19T00:15:03",
+      "txt_date": "2026-12-19T00:45:03",
       "rank": 48,
       "rankTotal": 55,
-      "n7d": 458,
+      "n7d": 459,
       "avg7d": 8.3
     },
     {
@@ -570,13 +570,13 @@
       "wait_admit": 0,
       "wait_icu": 0,
       "wait_push": 0,
-      "wait_see": 1,
+      "wait_see": 0,
       "full": false,
-      "score": 1,
-      "txt_date": "2026-12-19T00:15:03",
-      "rank": 49,
+      "score": 0,
+      "txt_date": "2026-12-19T00:45:03",
+      "rank": 54,
       "rankTotal": 55,
-      "n7d": 458,
+      "n7d": 459,
       "avg7d": 0.9
     },
     {
@@ -586,15 +586,15 @@
       "areaCode": "03",
       "level": "醫學中心",
       "wait_admit": 12,
-      "wait_icu": 1,
+      "wait_icu": 0,
       "wait_push": 0,
       "wait_see": 2,
       "full": false,
-      "score": 15,
-      "txt_date": "2026-12-19T00:15:02",
-      "rank": 24,
+      "score": 14,
+      "txt_date": "2026-12-19T00:45:02",
+      "rank": 26,
       "rankTotal": 55,
-      "n7d": 458,
+      "n7d": 459,
       "avg7d": 15.5
     },
     {
@@ -609,10 +609,10 @@
       "wait_see": 1,
       "full": false,
       "score": 1,
-      "txt_date": "2026-12-19T00:15:02",
-      "rank": 50,
+      "txt_date": "2026-12-19T00:45:02",
+      "rank": 49,
       "rankTotal": 55,
-      "n7d": 458,
+      "n7d": 459,
       "avg7d": 1.1
     },
     {
@@ -621,16 +621,16 @@
       "region": "台中",
       "areaCode": "03",
       "level": "區域醫院",
-      "wait_admit": 0,
+      "wait_admit": 1,
       "wait_icu": 0,
       "wait_push": 0,
       "wait_see": 0,
       "full": false,
-      "score": 0,
-      "txt_date": "2026-12-19T00:15:02",
-      "rank": 53,
+      "score": 1,
+      "txt_date": "2026-12-19T00:45:02",
+      "rank": 50,
       "rankTotal": 55,
-      "n7d": 458,
+      "n7d": 459,
       "avg7d": 3.5
     },
     {
@@ -645,10 +645,10 @@
       "wait_see": 0,
       "full": false,
       "score": 2,
-      "txt_date": "2026-12-19T00:15:03",
+      "txt_date": "2026-12-19T00:45:03",
       "rank": 46,
       "rankTotal": 55,
-      "n7d": 458,
+      "n7d": 459,
       "avg7d": 8.9
     },
     {
@@ -663,10 +663,10 @@
       "wait_see": 0,
       "full": false,
       "score": 1,
-      "txt_date": "2026-12-19T00:15:02",
+      "txt_date": "2026-12-19T00:45:02",
       "rank": 51,
       "rankTotal": 55,
-      "n7d": 458,
+      "n7d": 459,
       "avg7d": 1.6
     },
     {
@@ -676,15 +676,15 @@
       "areaCode": "37",
       "level": "醫學中心",
       "wait_admit": 2,
-      "wait_icu": 0,
+      "wait_icu": 1,
       "wait_push": 0,
-      "wait_see": 1,
+      "wait_see": 0,
       "full": false,
       "score": 3,
-      "txt_date": "2026-12-19T00:15:03",
-      "rank": 41,
+      "txt_date": "2026-12-19T00:45:03",
+      "rank": 44,
       "rankTotal": 55,
-      "n7d": 458,
+      "n7d": 459,
       "avg7d": 9.4
     },
     {
@@ -699,7 +699,7 @@
       "wait_see": null,
       "full": false,
       "score": null,
-      "txt_date": "2026-12-19T00:15:03",
+      "txt_date": "2026-12-19T00:45:03",
       "n7d": 0,
       "avg7d": null
     },
@@ -715,10 +715,10 @@
       "wait_see": 0,
       "full": false,
       "score": 0,
-      "txt_date": "2026-12-19T00:15:03",
-      "rank": 54,
+      "txt_date": "2026-12-19T00:45:03",
+      "rank": 55,
       "rankTotal": 55,
-      "n7d": 458,
+      "n7d": 459,
       "avg7d": 3.3
     },
     {
@@ -733,7 +733,7 @@
       "wait_see": null,
       "full": false,
       "score": null,
-      "txt_date": "2026-12-19T00:15:02",
+      "txt_date": "2026-12-19T00:45:02",
       "n7d": 0,
       "avg7d": null
     },
@@ -743,16 +743,16 @@
       "region": "台中",
       "areaCode": "03",
       "level": "醫學中心",
-      "wait_admit": 7,
+      "wait_admit": 8,
       "wait_icu": 0,
       "wait_push": 0,
-      "wait_see": 0,
+      "wait_see": 1,
       "full": false,
-      "score": 7,
-      "txt_date": "2026-12-19T00:15:02",
-      "rank": 36,
+      "score": 9,
+      "txt_date": "2026-12-19T00:45:02",
+      "rank": 34,
       "rankTotal": 55,
-      "n7d": 458,
+      "n7d": 459,
       "avg7d": 11.9
     },
     {
@@ -761,16 +761,16 @@
       "region": "台中",
       "areaCode": "03",
       "level": "醫學中心",
-      "wait_admit": 12,
+      "wait_admit": 14,
       "wait_icu": 3,
       "wait_push": 0,
-      "wait_see": 11,
+      "wait_see": 10,
       "full": false,
-      "score": 26,
-      "txt_date": "2026-12-19T00:15:02",
-      "rank": 15,
+      "score": 27,
+      "txt_date": "2026-12-19T00:45:02",
+      "rank": 12,
       "rankTotal": 55,
-      "n7d": 458,
+      "n7d": 459,
       "avg7d": 23.9
     },
     {
@@ -782,13 +782,13 @@
       "wait_admit": 0,
       "wait_icu": 0,
       "wait_push": 0,
-      "wait_see": 8,
+      "wait_see": 7,
       "full": false,
-      "score": 8,
-      "txt_date": "2026-12-19T00:15:02",
-      "rank": 34,
+      "score": 7,
+      "txt_date": "2026-12-19T00:45:02",
+      "rank": 37,
       "rankTotal": 55,
-      "n7d": 458,
+      "n7d": 459,
       "avg7d": 4.3
     },
     {
@@ -803,10 +803,10 @@
       "wait_see": 1,
       "full": false,
       "score": 2,
-      "txt_date": "2026-12-19T00:15:02",
+      "txt_date": "2026-12-19T00:45:02",
       "rank": 47,
       "rankTotal": 55,
-      "n7d": 458,
+      "n7d": 459,
       "avg7d": 2
     },
     {
@@ -815,16 +815,16 @@
       "region": "台南",
       "areaCode": "05",
       "level": "醫學中心",
-      "wait_admit": 21,
+      "wait_admit": 22,
       "wait_icu": 4,
       "wait_push": 0,
-      "wait_see": 3,
+      "wait_see": 1,
       "full": false,
-      "score": 28,
-      "txt_date": "2026-12-19T00:15:02",
-      "rank": 11,
+      "score": 27,
+      "txt_date": "2026-12-19T00:45:02",
+      "rank": 13,
       "rankTotal": 55,
-      "n7d": 458,
+      "n7d": 459,
       "avg7d": 47.5
     },
     {
@@ -833,16 +833,16 @@
       "region": "雲林",
       "areaCode": "39",
       "level": "區域醫院",
-      "wait_admit": 27,
-      "wait_icu": 1,
+      "wait_admit": 26,
+      "wait_icu": 0,
       "wait_push": 0,
-      "wait_see": 0,
+      "wait_see": 2,
       "full": false,
       "score": 28,
-      "txt_date": "2026-12-19T00:15:03",
-      "rank": 12,
+      "txt_date": "2026-12-19T00:45:03",
+      "rank": 10,
       "rankTotal": 55,
-      "n7d": 458,
+      "n7d": 459,
       "avg7d": 18.4
     },
     {
@@ -857,11 +857,11 @@
       "wait_see": 4,
       "full": false,
       "score": 11,
-      "txt_date": "2026-12-19T00:15:02",
-      "rank": 29,
+      "txt_date": "2026-12-19T00:45:03",
+      "rank": 30,
       "rankTotal": 55,
-      "n7d": 458,
-      "avg7d": 20.6
+      "n7d": 459,
+      "avg7d": 20.5
     },
     {
       "id": "1140010510",
@@ -875,10 +875,10 @@
       "wait_see": 2,
       "full": false,
       "score": 5,
-      "txt_date": "2026-12-19T00:15:03",
+      "txt_date": "2026-12-19T00:45:03",
       "rank": 39,
       "rankTotal": 55,
-      "n7d": 458,
+      "n7d": 459,
       "avg7d": 12.5
     },
     {
@@ -893,10 +893,10 @@
       "wait_see": 0,
       "full": false,
       "score": 21,
-      "txt_date": "2026-12-19T00:15:03",
-      "rank": 20,
+      "txt_date": "2026-12-19T00:45:03",
+      "rank": 19,
       "rankTotal": 55,
-      "n7d": 458,
+      "n7d": 459,
       "avg7d": 17.4
     },
     {
@@ -905,16 +905,16 @@
       "region": "台南",
       "areaCode": "05",
       "level": "醫學中心",
-      "wait_admit": 21,
+      "wait_admit": 20,
       "wait_icu": 1,
       "wait_push": 0,
       "wait_see": 3,
       "full": false,
-      "score": 25,
-      "txt_date": "2026-12-19T00:15:02",
-      "rank": 16,
+      "score": 24,
+      "txt_date": "2026-12-19T00:45:02",
+      "rank": 15,
       "rankTotal": 55,
-      "n7d": 458,
+      "n7d": 459,
       "avg7d": 23.4
     },
     {
@@ -923,16 +923,16 @@
       "region": "高雄",
       "areaCode": "07",
       "level": "醫學中心",
-      "wait_admit": 27,
+      "wait_admit": 28,
       "wait_icu": 4,
       "wait_push": 0,
       "wait_see": 1,
       "full": false,
-      "score": 32,
-      "txt_date": "2026-12-19T00:15:02",
+      "score": 33,
+      "txt_date": "2026-12-19T00:45:03",
       "rank": 5,
       "rankTotal": 55,
-      "n7d": 458,
+      "n7d": 459,
       "avg7d": 37.6
     },
     {
@@ -947,10 +947,10 @@
       "wait_see": 0,
       "full": false,
       "score": 1,
-      "txt_date": "2026-12-19T00:15:03",
+      "txt_date": "2026-12-19T00:45:03",
       "rank": 52,
       "rankTotal": 55,
-      "n7d": 458,
+      "n7d": 459,
       "avg7d": 6.2
     },
     {
@@ -959,17 +959,17 @@
       "region": "高雄",
       "areaCode": "07",
       "level": "醫學中心",
-      "wait_admit": 39,
+      "wait_admit": 41,
       "wait_icu": 3,
       "wait_push": 0,
       "wait_see": 0,
       "full": false,
-      "score": 42,
-      "txt_date": "2026-12-19T00:15:02",
+      "score": 44,
+      "txt_date": "2026-12-19T00:45:03",
       "rank": 3,
       "rankTotal": 55,
-      "n7d": 458,
-      "avg7d": 67.4
+      "n7d": 459,
+      "avg7d": 67.3
     },
     {
       "id": "1142120001",
@@ -980,13 +980,13 @@
       "wait_admit": 6,
       "wait_icu": 0,
       "wait_push": 0,
-      "wait_see": 1,
+      "wait_see": 2,
       "full": false,
-      "score": 7,
-      "txt_date": "2026-12-19T00:15:02",
-      "rank": 37,
+      "score": 8,
+      "txt_date": "2026-12-19T00:45:03",
+      "rank": 36,
       "rankTotal": 55,
-      "n7d": 458,
+      "n7d": 459,
       "avg7d": 17.4
     },
     {
@@ -998,13 +998,13 @@
       "wait_admit": 0,
       "wait_icu": 0,
       "wait_push": 0,
-      "wait_see": 0,
+      "wait_see": 1,
       "full": false,
-      "score": 0,
-      "txt_date": "2026-12-19T00:15:03",
-      "rank": 55,
+      "score": 1,
+      "txt_date": "2026-12-19T00:45:03",
+      "rank": 53,
       "rankTotal": 55,
-      "n7d": 458,
+      "n7d": 459,
       "avg7d": 9.8
     },
     {
@@ -1016,13 +1016,13 @@
       "wait_admit": 31,
       "wait_icu": 0,
       "wait_push": 0,
-      "wait_see": 0,
+      "wait_see": 2,
       "full": true,
-      "score": 31,
-      "txt_date": "2026-12-19T00:15:02",
-      "rank": 7,
+      "score": 33,
+      "txt_date": "2026-12-19T00:45:03",
+      "rank": 6,
       "rankTotal": 55,
-      "n7d": 458,
+      "n7d": 459,
       "avg7d": 48.1
     },
     {
@@ -1031,16 +1031,16 @@
       "region": "花蓮",
       "areaCode": "45",
       "level": "醫學中心",
-      "wait_admit": 9,
+      "wait_admit": 10,
       "wait_icu": 1,
       "wait_push": 0,
       "wait_see": 0,
       "full": false,
-      "score": 10,
-      "txt_date": "2026-12-19T00:15:03",
-      "rank": 32,
+      "score": 11,
+      "txt_date": "2026-12-19T00:45:03",
+      "rank": 31,
       "rankTotal": 55,
-      "n7d": 458,
+      "n7d": 459,
       "avg7d": 21.8
     },
     {
@@ -1055,10 +1055,10 @@
       "wait_see": 0,
       "full": false,
       "score": 3,
-      "txt_date": "2026-12-19T00:15:03",
-      "rank": 42,
+      "txt_date": "2026-12-19T00:45:03",
+      "rank": 45,
       "rankTotal": 55,
-      "n7d": 458,
+      "n7d": 459,
       "avg7d": 5.8
     }
   ],
@@ -1066,13 +1066,26 @@
     {
       "region": "桃園",
       "n": 2,
-      "avgScore": 43,
+      "avgScore": 41.5,
       "hospitals": [
         "部立桃園",
         "林口長庚"
       ],
-      "n7d": 458,
+      "n7d": 459,
       "avg7d": 64.2
+    },
+    {
+      "region": "高雄",
+      "n": 4,
+      "avgScore": 29.5,
+      "hospitals": [
+        "高雄榮總",
+        "高雄長庚",
+        "義大醫院",
+        "高醫"
+      ],
+      "n7d": 459,
+      "avg7d": 42.6
     },
     {
       "region": "雲林",
@@ -1081,37 +1094,24 @@
       "hospitals": [
         "臺大雲林"
       ],
-      "n7d": 458,
+      "n7d": 459,
       "avg7d": 18.4
-    },
-    {
-      "region": "高雄",
-      "n": 4,
-      "avgScore": 28,
-      "hospitals": [
-        "高雄榮總",
-        "高雄長庚",
-        "義大醫院",
-        "高醫"
-      ],
-      "n7d": 458,
-      "avg7d": 42.6
     },
     {
       "region": "台南",
       "n": 2,
-      "avgScore": 26.5,
+      "avgScore": 25.5,
       "hospitals": [
         "成大醫院",
         "永康奇美"
       ],
-      "n7d": 458,
+      "n7d": 459,
       "avg7d": 35.4
     },
     {
       "region": "台北",
       "n": 10,
-      "avgScore": 21.4,
+      "avgScore": 21.9,
       "hospitals": [
         "聯醫仁愛",
         "臺大",
@@ -1124,13 +1124,13 @@
         "北醫",
         "萬芳"
       ],
-      "n7d": 458,
+      "n7d": 459,
       "avg7d": 28.2
     },
     {
       "region": "新北",
       "n": 8,
-      "avgScore": 20.4,
+      "avgScore": 19.3,
       "hospitals": [
         "部立臺北",
         "亞東",
@@ -1141,18 +1141,29 @@
         "部立雙和",
         "輔大"
       ],
-      "n7d": 458,
+      "n7d": 459,
       "avg7d": 24.3
     },
     {
       "region": "基隆",
       "n": 1,
-      "avgScore": 20,
+      "avgScore": 17,
       "hospitals": [
         "基隆長庚"
       ],
-      "n7d": 458,
+      "n7d": 459,
       "avg7d": 17.5
+    },
+    {
+      "region": "宜蘭",
+      "n": 2,
+      "avgScore": 14,
+      "hospitals": [
+        "陽交大附醫",
+        "博愛"
+      ],
+      "n7d": 459,
+      "avg7d": 12.2
     },
     {
       "region": "嘉義",
@@ -1163,47 +1174,36 @@
         "嘉義長庚",
         "大林慈濟"
       ],
-      "n7d": 458,
+      "n7d": 459,
       "avg7d": 16.8
-    },
-    {
-      "region": "宜蘭",
-      "n": 2,
-      "avgScore": 12,
-      "hospitals": [
-        "陽交大附醫",
-        "博愛"
-      ],
-      "n7d": 458,
-      "avg7d": 12.2
     },
     {
       "region": "花蓮",
       "n": 1,
-      "avgScore": 10,
+      "avgScore": 11,
       "hospitals": [
         "花蓮慈濟"
       ],
-      "n7d": 458,
+      "n7d": 459,
       "avg7d": 21.8
     },
     {
       "region": "新竹",
       "n": 4,
-      "avgScore": 8.3,
+      "avgScore": 9.3,
       "hospitals": [
         "臺大新竹",
         "東元",
         "新竹馬偕",
         "新竹馬偕兒童醫院"
       ],
-      "n7d": 458,
+      "n7d": 459,
       "avg7d": 9.4
     },
     {
       "region": "台中",
       "n": 8,
-      "avgScore": 7.5,
+      "avgScore": 7.8,
       "hospitals": [
         "中榮",
         "向上光田",
@@ -1214,7 +1214,7 @@
         "澄清中港",
         "大甲光田"
       ],
-      "n7d": 458,
+      "n7d": 459,
       "avg7d": 8
     },
     {
@@ -1224,8 +1224,19 @@
       "hospitals": [
         "台東馬偕"
       ],
-      "n7d": 458,
+      "n7d": 459,
       "avg7d": 5.8
+    },
+    {
+      "region": "苗栗",
+      "n": 2,
+      "avgScore": 2,
+      "hospitals": [
+        "為恭",
+        "大千"
+      ],
+      "n7d": 459,
+      "avg7d": 6.3
     },
     {
       "region": "彰化",
@@ -1236,40 +1247,29 @@
         "彰基",
         "彰濱秀傳"
       ],
-      "n7d": 458,
+      "n7d": 459,
       "avg7d": 7.2
-    },
-    {
-      "region": "苗栗",
-      "n": 2,
-      "avgScore": 1.5,
-      "hospitals": [
-        "為恭",
-        "大千"
-      ],
-      "n7d": 458,
-      "avg7d": 6.3
-    },
-    {
-      "region": "南投",
-      "n": 1,
-      "avgScore": 1,
-      "hospitals": [
-        "部立南投"
-      ],
-      "n7d": 458,
-      "avg7d": 0.9
     },
     {
       "region": "屏東",
       "n": 2,
-      "avgScore": 0.5,
+      "avgScore": 1,
       "hospitals": [
         "安泰",
         "屏基"
       ],
-      "n7d": 458,
+      "n7d": 459,
       "avg7d": 8
+    },
+    {
+      "region": "南投",
+      "n": 1,
+      "avgScore": 0,
+      "hospitals": [
+        "部立南投"
+      ],
+      "n7d": 459,
+      "avg7d": 0.9
     }
   ]
 }
